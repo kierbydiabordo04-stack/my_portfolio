@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV — Kierby P. Diabordo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #eef2f7;
+      --paper: #ffffff;
+      --sidebar: #0f172a;
+      --sidebar-muted: #cbd5e1;
+      --sidebar-border: rgba(255, 255, 255, 0.12);
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #3b82f6;
+      --accent-soft: #eff6ff;
+      --accent-text: #1d4ed8;
+      --border: #e2e8f0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 1.75rem 1rem 3rem;
+    }
+
+    .toolbar {
+      max-width: 900px;
+      margin: 0 auto 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.6rem 1.15rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #2563eb 0%, #6366f1 100%);
+      border-color: transparent;
+      color: #fff;
+    }
+
+    /* Two-column Resume Sheet */
+    .resume {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--paper);
+      border-radius: 16px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+      border: 1px solid var(--border);
+    }
+
+    /* Left Sidebar */
+    .sidebar {
+      background: var(--sidebar);
+      color: #f8fafc;
+      padding: 2rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .photo-wrap {
+      width: 118px;
+      height: 118px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid rgba(59, 130, 246, 0.55);
+      background: #f8fafc;
+      margin: 0 auto;
+    }
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .side-block h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #60a5fa;
+      padding-bottom: 0.4rem;
+      margin-bottom: 0.65rem;
+      border-bottom: 1px solid var(--sidebar-border);
+    }
+
+    .side-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      font-size: 0.82rem;
+      color: var(--sidebar-muted);
+    }
+    .side-list strong {
+      display: block;
+      color: #f8fafc;
+      font-weight: 600;
+      font-size: 0.76rem;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.38rem;
+    }
+    .side-pill {
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.24rem 0.58rem;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #e2e8f0;
+    }
+
+    /* Main Content */
+    .content {
+      padding: 2.25rem 2.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.45rem;
+    }
+
+    .cv-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.1rem;
+    }
+    .cv-header h1 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 2rem;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      color: var(--text);
+    }
+    .cv-role {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--accent-text);
+      margin-top: 0.35rem;
+    }
+
+    .section-title {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-text);
+      margin-bottom: 0.65rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Education Card */
+    .edu-card {
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+    }
+    .edu-card h3 {
+      font-size: 0.94rem;
+      color: var(--text);
+      margin-bottom: 0.15rem;
+    }
+    .edu-meta {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Balanced 2x2 Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+    .skill-box {
+      padding: 0.75rem 0.9rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+    }
+    .skill-box h3 {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.25rem;
+    }
+    .skill-box p {
+      font-size: 0.8rem;
+      line-height: 1.45;
+    }
+
+    /* Projects */
+    .project-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .project-item {
+      padding-bottom: 0.7rem;
+      border-bottom: 1px dashed var(--border);
+    }
+    .project-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .project-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.2rem;
+    }
+    .project-head h3 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .tech-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+    }
+    .project-item p {
+      font-size: 0.82rem;
+    }
+
+    /* Certificates note */
+    .cert-box {
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      border: 1px solid #bfdbfe;
+      font-size: 0.82rem;
+      color: #1e3a8a;
+    }
+
+    @media (max-width: 720px) {
+      .resume {
+        grid-template-columns: 1fr;
+      }
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+      .content {
+        padding: 1.75rem 1.4rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none;
+      }
+      .resume {
+        max-width: 100%;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn">&larr; Back to Portfolio</a>
+    <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="resume">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="photo-wrap">
+        <img src="assets/profile.jpg" alt="Kierby P. Diabordo" />
+      </div>
+
+      <div class="side-block">
+        <h2>Contact</h2>
+        <ul class="side-list">
+          <li><strong>Email</strong>kierbydiabordo04@gmail.com</li>
+          <li><strong>GitHub</strong>github.com/kierbydiabordo04-stack</li>
+          <li><strong>LinkedIn</strong>linkedin.com/in/kierby-diabordo-322472371</li>
+          <li><strong>Facebook</strong>facebook.com/cloudscade</li>
+          <li><strong>Section</strong>BSIT - 4B</li>
+        </ul>
+      </div>
+
+      <div class="side-block">
+        <h2>Core Focus</h2>
+        <div class="pill-list">
+          <span class="side-pill">Programming</span>
+          <span class="side-pill">Web Development</span>
+          <span class="side-pill">Software Dev</span>
+          <span class="side-pill">Networking</span>
+          <span class="side-pill">Cybersecurity</span>
+        </div>
+      </div>
+
+      <div class="side-block">
+        <h2>Tools &amp; Tech</h2>
+        <div class="pill-list">
+          <span class="side-pill">JavaScript</span>
+          <span class="side-pill">HTML5 / CSS3</span>
+          <span class="side-pill">Prolog</span>
+          <span class="side-pill">Java</span>
+          <span class="side-pill">Python</span>
+          <span class="side-pill">MySQL</span>
+          <span class="side-pill">Git &amp; GitHub</span>
+          <span class="side-pill">VS Code</span>
+          <span class="side-pill">Packet Tracer</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="content">
+      <header class="cv-header">
+        <h1>Kierby P. Diabordo</h1>
+        <p class="cv-role">IT Student | Programming Major | Aspiring Software Developer</p>
+      </header>
+
+      <section>
+        <h2 class="section-title">Profile Summary</h2>
+        <p>
+          Bachelor of Science in Information Technology student majoring in Programming (BSIT - 4B).
+          Passionate about technology, software development, web development, networking, and cybersecurity.
+          Committed to continuous learning and building practical, reliable digital solutions.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="section-title">Education</h2>
+        <div class="edu-card">
+          <h3>Bachelor of Science in Information Technology (BSIT)</h3>
+          <p class="edu-meta">Major in Programming &bull; Section: BSIT - 4B &bull; Southern Leyte State University - Bontoc Campus</p>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>Programming</h3>
+            <p>JavaScript, HTML5, CSS3, Prolog, Java, Python</p>
+          </div>
+          <div class="skill-box">
+            <h3>Web Development</h3>
+            <p>Frontend Development, Responsive Web Design, Website Development, UI/UX Fundamentals</p>
+          </div>
+          <div class="skill-box">
+            <h3>Database &amp; Tools</h3>
+            <p>MySQL, Git, GitHub, Visual Studio Code</p>
+          </div>
+          <div class="skill-box">
+            <h3>Networking &amp; Cybersecurity</h3>
+            <p>Computer Networking, Cisco Packet Tracer, Network Security &amp; Ethical Hacking Fundamentals, Windows PowerShell</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="project-list">
+          <div class="project-item">
+            <div class="project-head">
+              <h3>Personal Portfolio Website</h3>
+              <span class="tech-badge">HTML &bull; CSS &bull; JS</span>
+            </div>
+            <p>Responsive developer portfolio featuring dark/light theme support, project showcase, and an interactive certificate gallery.</p>
+          </div>
+          <div class="project-item">
+            <div class="project-head">
+              <h3>JavaScript Hash Table Implementation</h3>
+              <span class="tech-badge">JavaScript &bull; Data Structures</span>
+            </div>
+            <p>Hash table implementation supporting INSERT, SEARCH, RETRIEVE, and DELETE operations.</p>
+          </div>
+          <div class="project-item">
+            <div class="project-head">
+              <h3>Intelligent IT Diagnostics System</h3>
+              <span class="tech-badge">Prolog &bull; Logic Programming</span>
+            </div>
+            <p>Expert system designed to identify common IT device issues and provide recommended troubleshooting solutions.</p>
+          </div>
+          <div class="project-item">
+            <div class="project-head">
+              <h3>Network Configuration Laboratory</h3>
+              <span class="tech-badge">Cisco Packet Tracer</span>
+            </div>
+            <p>Networking exercises covering IP addressing, subnetting, routing, and device configuration.</p>
+          </div>
+          <div class="project-item">
+            <div class="project-head">
+              <h3>Student Profile Website</h3>
+              <span class="tech-badge">HTML5 &bull; CSS3</span>
+            </div>
+            <p>Clean, responsive student profile webpage practicing semantic structure and modern styling.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title">Certificates</h2>
+        <div class="cert-box">
+          <strong>17 Coursera Certificates</strong> archived in the portfolio <code>certificate/</code> folder.
+          Edit this page directly or replace <code>profile.cvFile</code> in <code>data.js</code> with your official PDF anytime.
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

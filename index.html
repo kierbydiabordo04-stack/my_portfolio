@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kierby P. Diabordo — Portfolio 2026</title>
+  <meta
+    name="description"
+    content="Luxury editorial personal portfolio of Kierby P. Diabordo, a BSIT - 4B student majoring in Programming at Southern Leyte State University - Bontoc Campus."
+  />
+  <meta name="author" content="Kierby P. Diabordo" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,500&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Minimal Editorial Header -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="Kierby P. Diabordo home">
+        KIERBY<span class="brand-dot">.</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO — MAGAZINE COVER LAYERED COMPOSITION -->
+    <section id="home" class="hero">
+      <div class="hero-stage">
+        <div class="hero-meta-bar container">
+          <span>IT STUDENT / PROGRAMMING MAJOR</span>
+          <span>PERSONAL PORTFOLIO / 2026</span>
+        </div>
+
+        <!-- Back Layer: Giant PORTFOLIO Typography -->
+        <h1 class="hero-display" aria-label="Portfolio">PORTFOLIO</h1>
+
+        <!-- Side Editorial Copy -->
+        <div class="hero-sides container">
+          <div class="hero-side hero-side-left">
+            <p class="eyebrow">Programming &amp; Software Development</p>
+            <p class="hero-copy">
+              I'm <strong>Kierby P. Diabordo</strong>, a BSIT &ndash; 4B student majoring in Programming at Southern Leyte State University &ndash; Bontoc Campus. Passionate about building practical digital solutions through code.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-cream">Explore Projects</a>
+              <button type="button" class="btn btn-outline" id="download-cv-btn">View CV</button>
+            </div>
+          </div>
+
+          <div class="hero-side hero-side-right">
+            <p class="eyebrow">About Me</p>
+            <p class="hero-copy">
+              Dedicated to writing clean, maintainable code, designing responsive web interfaces, and continuously learning software development, networking, and cybersecurity fundamentals.
+            </p>
+          </div>
+        </div>
+
+        <!-- Foreground Layer: Centered Transparent Portrait -->
+        <div class="hero-portrait-layer" id="hero-profile-media">
+          <img
+            src="assets/images/profile-transparent.png"
+            alt="Kierby P. Diabordo"
+          />
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="hero-bottom-bar container">
+          <div class="social-row" id="hero-socials" aria-label="Social links"></div>
+          <p class="hero-bottom-meta">KIERBY P. DIABORDO &middot; BSIT &ndash; 4B &middot; PROGRAMMING</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT EDITORIAL STRIP -->
+    <section id="about" class="section border-top">
+      <div class="container">
+        <div class="about-strip reveal">
+          <p class="eyebrow">About Me</p>
+          <p class="about-lead">
+            Dedicated to writing maintainable code, exploring modern web development, and building strong foundations in data structures, computer networking, and cybersecurity through continuous learning and hands-on projects.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SELECTED PROJECTS -->
+    <section id="projects" class="section border-top">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Selected Projects <span class="star" aria-hidden="true">&#10022;</span></h2>
+          <p class="section-sub">Academic &amp; personal works built across web development, data structures, logic programming, and networking.</p>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. MY PROCESS & TECHNICAL SKILLS -->
+    <section id="skills" class="section border-top">
+      <div class="container">
+        <div class="split-grid">
+          <div class="reveal">
+            <h2 class="section-title">My Process <span class="star" aria-hidden="true">&#10022;</span></h2>
+            <ol class="process-list">
+              <li>
+                <span class="process-num">01</span>
+                <div>
+                  <h3>Learn</h3>
+                  <p>Understand core technologies, logic, and foundational concepts.</p>
+                </div>
+              </li>
+              <li>
+                <span class="process-num">02</span>
+                <div>
+                  <h3>Plan</h3>
+                  <p>Organize ideas, structure data, and define clear project requirements.</p>
+                </div>
+              </li>
+              <li>
+                <span class="process-num">03</span>
+                <div>
+                  <h3>Develop</h3>
+                  <p>Write clean, readable, and maintainable code across each feature.</p>
+                </div>
+              </li>
+              <li>
+                <span class="process-num">04</span>
+                <div>
+                  <h3>Test</h3>
+                  <p>Identify errors, verify responsiveness, and improve functionality.</p>
+                </div>
+              </li>
+              <li>
+                <span class="process-num">05</span>
+                <div>
+                  <h3>Improve</h3>
+                  <p>Continue learning, gathering feedback, and refining every project.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="reveal">
+            <h2 class="section-title">Tools &amp; Technologies <span class="star" aria-hidden="true">&#10022;</span></h2>
+            <div class="tools-grid">
+              <div class="tool-card">JavaScript</div>
+              <div class="tool-card">HTML5</div>
+              <div class="tool-card">CSS3</div>
+              <div class="tool-card">Prolog</div>
+              <div class="tool-card">Visual Studio Code</div>
+              <div class="tool-card">Git</div>
+              <div class="tool-card">GitHub</div>
+              <div class="tool-card">Cisco Packet Tracer</div>
+            </div>
+            <div class="skills-hidden-mount" id="skills-grid" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CERTIFICATES & ACHIEVEMENTS -->
+    <section id="certificates" class="section border-top">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <h2 class="section-title">Certificates &amp; Achievements <span class="star" aria-hidden="true">&#10022;</span></h2>
+            <p class="section-sub">
+              Showing <strong id="cert-count">0</strong> archived certificates from the <code>certificate/</code> folder. Update titles and dates in <code>data.js</code>.
+            </p>
+          </div>
+          <div class="cert-toolbar-actions">
+            <label class="btn btn-outline btn-sm" for="cert-upload-input">Preview Local File</label>
+            <input
+              type="file"
+              id="cert-upload-input"
+              accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf"
+              multiple
+              hidden
+            />
+          </div>
+        </div>
+
+        <p class="upload-notice" id="upload-notice" role="status" aria-live="polite" hidden></p>
+        <div class="certs-grid" id="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION -->
+    <section id="education" class="section border-top">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Education &amp; Academic Background</h2>
+        </div>
+        <div class="education-wrap reveal" id="education-timeline"></div>
+      </div>
+    </section>
+
+    <!-- 6. MY DEVELOPMENT JOURNEY -->
+    <section class="section border-top">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">My Development Journey <span class="star" aria-hidden="true">&#10022;</span></h2>
+        </div>
+        <div class="journey-grid">
+          <article class="journey-card reveal">
+            <span class="journey-index">01</span>
+            <h3>My Programming Journey</h3>
+            <p>
+              Building strong problem-solving habits through JavaScript, data structures, and logic programming in Prolog while studying BSIT.
+            </p>
+          </article>
+          <article class="journey-card reveal">
+            <span class="journey-index">02</span>
+            <h3>Exploring Web Development</h3>
+            <p>
+              Crafting responsive, accessible websites with HTML5, CSS3, and vanilla JavaScript with attention to typography, spacing, and usability.
+            </p>
+          </article>
+          <article class="journey-card reveal">
+            <span class="journey-index">03</span>
+            <h3>Learning Networking &amp; Cybersecurity</h3>
+            <p>
+              Practicing IP addressing, subnetting, and routing in Cisco Packet Tracer alongside cybersecurity and defensive security fundamentals.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION -->
+    <section id="contact" class="section border-top">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro reveal">
+            <h2 class="contact-display">
+              LET'S CREATE<br />
+              SOMETHING<br />
+              <em>MEANINGFUL.</em>
+            </h2>
+            <p class="section-sub">
+              I'm always interested in learning, connecting, and exploring opportunities in technology.
+            </p>
+            <ul class="contact-list" id="contact-list"></ul>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+                <span class="field-error" id="error-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                <span class="field-error" id="error-email"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Collaboration, inquiry, or hello" required />
+              <span class="field-error" id="error-subject"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+              <span class="field-error" id="error-message"></span>
+            </div>
+
+            <button type="submit" class="btn btn-cream btn-full">Validate &amp; Prepare Message</button>
+            <p class="form-disclaimer">
+              No backend email server is connected yet; submitting validates your message and provides a direct email draft link.
+            </p>
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">KIERBY P. DIABORDO</p>
+        <p class="footer-role">IT STUDENT | PROGRAMMING MAJOR</p>
+        <p class="footer-note">Thank you for visiting my portfolio.</p>
+      </div>
+      <div class="footer-right">
+        <div class="social-row" id="footer-socials" aria-label="Footer social links"></div>
+        <p class="copyright">&copy; <span id="current-year"></span> Kierby P. Diabordo.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">&#8593;</button>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="modal-backdrop" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <h3 id="modal-title">Certificate Preview</h3>
+          <p class="modal-meta" id="modal-meta"></p>
+        </div>
+        <div class="modal-header-actions">
+          <a href="#" class="btn btn-outline btn-sm" id="modal-download" download>Download</a>
+          <a href="#" class="btn btn-outline btn-sm" id="modal-open-new" target="_blank" rel="noopener noreferrer">Open Tab</a>
+          <button type="button" class="btn btn-outline btn-sm" id="modal-close" aria-label="Close certificate preview">Close</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <p class="modal-description" id="modal-description"></p>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
