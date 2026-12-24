@@ -1,18 +1,20 @@
 /* ==========================================================
    Kierby P. Diabordo — Luxury Editorial Creative Portfolio
-   Palette: #100C0D / #191415 / #521D27 / #702B35 / #E6D0BF
+   SLSU Theme (Deep Navy, Royal Blue, Gold & Crisp White)
+   Palette: #08121F / #0D1D33 / #003A78 / #0057B8 / #E6B83F / #F4F7FB
    ========================================================== */
 
 :root {
-  --bg: #100c0d;
-  --bg-secondary: #191415;
-  --burgundy: #521d27;
-  --wine: #702b35;
-  --cream: #e6d0bf;
-  --text: #e9ded5;
-  --muted: #b7aaa2;
-  --border: #393031;
-  --border-soft: rgba(230, 208, 191, 0.14);
+  --bg: #08121f;
+  --bg-secondary: #0d1d33;
+  --burgundy: #003a78;
+  --wine: #0057b8;
+  --gold: #e6b83f;
+  --cream: #f4f7fb;
+  --text: #dde6f0;
+  --muted: #9ab0c7;
+  --border: #1e3a5f;
+  --border-soft: rgba(244, 247, 251, 0.14);
   --font-serif: "Bodoni Moda", Georgia, serif;
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
   --transition: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
@@ -48,7 +50,7 @@ a { color: inherit; text-decoration: none; }
 code {
   font-size: 0.86em;
   color: var(--cream);
-  background: rgba(112, 43, 53, 0.35);
+  background: rgba(0, 87, 184, 0.32);
   padding: 0.1em 0.38em;
   border-radius: 4px;
 }
@@ -83,7 +85,7 @@ code {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(16, 12, 13, 0.9);
+  background: rgba(8, 18, 31, 0.9);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
@@ -103,7 +105,7 @@ code {
   letter-spacing: 0.14em;
   color: var(--cream);
 }
-.brand-dot { color: var(--wine); }
+.brand-dot { color: var(--gold); }
 
 .nav-links {
   list-style: none;
@@ -190,12 +192,12 @@ code {
 .btn-full { width: 100%; }
 
 .btn-cream {
-  background: var(--cream);
+  background: var(--gold);
   color: var(--bg);
-  border-color: var(--cream);
+  border-color: var(--gold);
 }
 .btn-cream:hover {
-  background: #f2e2d5;
+  background: #f0ca5f;
   transform: translateY(-1px);
 }
 
@@ -205,8 +207,8 @@ code {
   border-color: var(--border);
 }
 .btn-outline:hover {
-  border-color: var(--cream);
-  background: rgba(230, 208, 191, 0.06);
+  border-color: var(--gold);
+  background: rgba(230, 184, 63, 0.08);
 }
 
 /* Social Row */
@@ -239,8 +241,8 @@ code {
   padding: 0;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 50% 44%, rgba(82, 29, 39, 0.72) 0%, rgba(16, 12, 13, 0.96) 66%),
-    linear-gradient(180deg, #100c0d 0%, #2b0f16 58%, #100c0d 100%);
+    radial-gradient(ellipse at 50% 44%, rgba(0, 87, 184, 0.52) 0%, rgba(8, 18, 31, 0.96) 66%),
+    linear-gradient(180deg, #08121f 0%, #002855 58%, #08121f 100%);
 }
 
 .hero-stage {
@@ -337,7 +339,7 @@ code {
   font-size: 0.68rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #d6b69d;
+  color: var(--gold);
   margin-bottom: 0.7rem;
   font-weight: 600;
 }
@@ -370,8 +372,8 @@ code {
   gap: 1rem;
   flex-wrap: wrap;
   padding: 0.85rem 0 1rem;
-  border-top: 1px solid rgba(230, 208, 191, 0.18);
-  background: rgba(16, 12, 13, 0.55);
+  border-top: 1px solid rgba(244, 247, 251, 0.18);
+  background: rgba(8, 18, 31, 0.62);
 }
 
 .hero-bottom-bar .social-row {
@@ -417,7 +419,7 @@ code {
   margin-bottom: 0.6rem;
 }
 .star {
-  color: var(--wine);
+  color: var(--gold);
   font-size: 0.7em;
   vertical-align: middle;
   margin-left: 0.2rem;
@@ -449,7 +451,7 @@ code {
 
 .project-media {
   aspect-ratio: 16 / 10;
-  background: linear-gradient(135deg, var(--burgundy) 0%, #1c1214 100%);
+  background: linear-gradient(135deg, var(--burgundy) 0%, #091729 100%);
   border-bottom: 1px solid var(--border);
   display: grid;
   place-items: center;
@@ -464,7 +466,7 @@ code {
   font-family: var(--font-serif);
   font-size: 3rem;
   font-style: italic;
-  color: rgba(230, 208, 191, 0.35);
+  color: rgba(230, 184, 63, 0.42);
 }
 
 .project-body {
@@ -533,7 +535,7 @@ code {
   font-family: var(--font-serif);
   font-style: italic;
   font-size: 1.15rem;
-  color: #d6b69d;
+  color: var(--gold);
 }
 .process-list h3 {
   font-family: var(--font-serif);
@@ -573,7 +575,7 @@ code {
   margin-bottom: 1.5rem;
   padding: 0.9rem 1.15rem;
   border: 1px solid var(--wine);
-  background: rgba(82, 29, 39, 0.28);
+  background: rgba(0, 58, 120, 0.28);
   font-size: 0.86rem;
   color: var(--cream);
 }
@@ -587,7 +589,7 @@ code {
 .cert-card {
   display: flex;
   flex-direction: column;
-  background: linear-gradient(180deg, rgba(82, 29, 39, 0.42) 0%, var(--bg-secondary) 100%);
+  background: linear-gradient(180deg, rgba(0, 58, 120, 0.42) 0%, var(--bg-secondary) 100%);
   border: 1px solid var(--border);
   transition: transform var(--transition), border-color var(--transition);
 }
@@ -598,7 +600,7 @@ code {
 
 .cert-preview {
   aspect-ratio: 16 / 9.5;
-  background: rgba(16, 12, 13, 0.72);
+  background: rgba(8, 18, 31, 0.72);
   border-bottom: 1px solid var(--border);
   display: grid;
   place-items: center;
@@ -670,7 +672,7 @@ code {
   font-size: 0.7rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #d6b69d;
+  color: var(--gold);
   margin-bottom: 0.6rem;
 }
 .timeline-item h3 {
@@ -706,7 +708,7 @@ code {
   font-family: var(--font-serif);
   font-style: italic;
   font-size: 1.4rem;
-  color: #d6b69d;
+  color: var(--gold);
   margin-bottom: 0.75rem;
 }
 .journey-card h3 {
@@ -735,7 +737,7 @@ code {
   margin-bottom: 1.15rem;
 }
 .contact-display em {
-  color: #d6b69d;
+  color: var(--gold);
   font-style: italic;
 }
 
@@ -752,7 +754,7 @@ code {
   border-bottom: 1px solid var(--border);
   transition: color var(--transition);
 }
-.contact-item:hover { color: #d6b69d; }
+.contact-item:hover { color: var(--gold); }
 .contact-item svg { width: 18px; height: 18px; color: var(--muted); flex-shrink: 0; }
 .contact-item-label {
   display: block;
@@ -810,7 +812,7 @@ code {
 .form-status {
   padding: 0.85rem 1rem;
   border: 1px solid var(--wine);
-  background: rgba(82, 29, 39, 0.3);
+  background: rgba(0, 58, 120, 0.3);
   font-size: 0.86rem;
 }
 
@@ -882,7 +884,7 @@ code {
   position: fixed;
   inset: 0;
   z-index: 200;
-  background: rgba(16, 12, 13, 0.88);
+  background: rgba(8, 18, 31, 0.88);
   backdrop-filter: blur(8px);
   display: flex;
   align-items: center;
@@ -913,7 +915,7 @@ code {
 .modal-body {
   flex: 1;
   min-height: 460px;
-  background: #0a0708;
+  background: #050b14;
   display: flex;
   align-items: center;
   justify-content: center;
