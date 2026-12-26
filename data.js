@@ -116,6 +116,24 @@ const PORTFOLIO_DATA = {
       previewImage: "certificate/Coursera 5MKFGDRDKSGX.jpg",
       file: "certificate/Coursera 5MKFGDRDKSGX.pdf",
       type: "pdf"
+    },
+    {
+      title: "CCNA: Networking Basics, Switching, Addressing, and Routing",
+      issuer: "Logical Operations · Coursera",
+      date: "Dec 26, 2026",
+      description: "An online course authorized by Logical Operations and offered through Coursera. Verify at https://coursera.org/verify/H2SW16ST7IX3",
+      previewImage: "certificate/Coursera H2SW16ST7IX3.jpg",
+      file: "certificate/Coursera H2SW16ST7IX3.pdf",
+      type: "pdf"
+    },
+    {
+      title: "Data Communication Networks",
+      issuer: "STARWEAVER · Coursera",
+      date: "Dec 26, 2026",
+      description: "An online course authorized by STARWEAVER and offered through Coursera. Verify at https://coursera.org/verify/JLNJG7VG0B36",
+      previewImage: "certificate/Coursera JLNJG7VG0B36.jpg",
+      file: "certificate/Coursera JLNJG7VG0B36.pdf",
+      type: "pdf"
     }
   ]
 };
