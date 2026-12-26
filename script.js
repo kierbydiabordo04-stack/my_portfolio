@@ -432,9 +432,10 @@ function initContact() {
 
   const form = document.getElementById("contact-form");
   const status = document.getElementById("form-status");
+  const submitBtn = document.getElementById("contact-submit");
   if (!form) return;
 
-  form.addEventListener("submit", (e) => {
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const fields = {
       name: form.name.value.trim(),
@@ -462,10 +463,52 @@ function initContact() {
       return;
     }
 
-    const mailtoHref = `mailto:${encodeURIComponent(contact.email)}?subject=${encodeURIComponent(fields.subject)}&body=${encodeURIComponent(`From: ${fields.name} (${fields.email})\n\n${fields.message}`)}`;
+    const recipient = contact.email || "kierbydiabordo04@gmail.com";
+    const mailtoHref = `mailto:${encodeURIComponent(recipient)}?subject=${encodeURIComponent(fields.subject)}&body=${encodeURIComponent(`From: ${fields.name} (${fields.email})\n\n${fields.message}`)}`;
+
+    const originalLabel = submitBtn ? submitBtn.textContent : "Send Message";
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+    }
     status.hidden = false;
-    status.innerHTML = `Your message passed validation! Since no backend is configured, it was not sent automatically. <a href="${mailtoHref}" style="color:#60a5fa; text-decoration:underline;">Open in your email app</a> to send it.`;
-    showToast("Message validated. Ready to open in your email app.");
+    status.textContent = "Sending your message...";
+
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(recipient)}`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: JSON.stringify({
+          name: fields.name,
+          email: fields.email,
+          _subject: fields.subject,
+          message: fields.message,
+          _replyto: fields.email
+        })
+      });
+
+      const data = await res.json();
+      if (res.ok && (data.success === "true" || data.success === true)) {
+        status.textContent = "Message sent! Thank you for reaching out — I will reply soon.";
+        showToast("Message sent successfully!");
+        form.reset();
+      } else {
+        const serverMsg = data.message || "Could not send automatically right now.";
+        status.innerHTML = `${escapeHtml(serverMsg)} <a href="${mailtoHref}" style="color:#60a5fa; text-decoration:underline;">Open in your email app</a> to send it instead.`;
+        showToast(serverMsg);
+      }
+    } catch (err) {
+      status.innerHTML = `Could not send automatically right now. <a href="${mailtoHref}" style="color:#60a5fa; text-decoration:underline;">Open in your email app</a> to send it instead.`;
+      showToast("Could not send automatically. Try the email link.");
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalLabel;
+      }
+    }
   });
 }
 
