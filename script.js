@@ -274,6 +274,7 @@ function renderCertificates() {
           <div class="cert-btn-row">
             <button type="button" class="btn btn-primary btn-sm" data-cert-index="${index}">View Certificate</button>
             <a href="${url}" download class="btn btn-secondary btn-sm">Download</a>
+            ${cert.verifyUrl ? `<a href="${safeFileUrl(cert.verifyUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Verify on Coursera</a>` : ""}
           </div>
         </div>
       </article>`;
