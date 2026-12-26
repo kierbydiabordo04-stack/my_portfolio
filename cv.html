@@ -325,8 +325,43 @@
 <body>
   <div class="toolbar">
     <a href="index.html" class="btn">&larr; Back to Portfolio</a>
-    <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+    <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
+      <button type="button" class="btn" onclick="downloadCV()">Download</button>
+      <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+    </div>
   </div>
+  <script>
+    function downloadCV() {
+      const clone = document.documentElement.cloneNode(true);
+      const liveImg = document.querySelector('.photo-wrap img');
+      const cloneImg = clone.querySelector('.photo-wrap img');
+      if (liveImg && cloneImg && liveImg.complete && liveImg.naturalWidth > 0) {
+        try {
+          const canvas = document.createElement('canvas');
+          canvas.width = liveImg.naturalWidth;
+          canvas.height = liveImg.naturalHeight;
+          canvas.getContext('2d').drawImage(liveImg, 0, 0);
+          cloneImg.setAttribute('src', canvas.toDataURL('image/jpeg', 0.92));
+        } catch (err) {
+          // If canvas is tainted under file://, fall back to absolute path
+          cloneImg.setAttribute('src', liveImg.src);
+        }
+      }
+      // Remove toolbar and scripts from the downloaded copy
+      clone.querySelector('.toolbar')?.remove();
+      clone.querySelectorAll('script').forEach((s) => s.remove());
+      const html = '<!DOCTYPE html>\n' + clone.outerHTML;
+      const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Kierby-P-Diabordo-CV.html';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+  </script>
 
   <main class="resume">
     <!-- Left Sidebar -->

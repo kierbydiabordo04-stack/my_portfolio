@@ -79,12 +79,12 @@ const PORTFOLIO_DATA = {
   projects: [
     {
       id: "01",
-      title: "Cisco Packet Tracer Activity (Diabordo, Kierby - 2)",
+      title: "Cisco Packet Tracer Activity (Diabordo, Kierby - Project)",
       description:
         "A Cisco Packet Tracer networking activity covering topology setup, device configuration, and connectivity testing.",
       technologies: ["Cisco Packet Tracer", "Networking", "PKA"],
-      image: "",
-      liveUrl: "assets/projects/Diabordo_Kierby_pka-2.pka",
+      image: "assets/projects/pka-preview.jpg",
+      liveUrl: "assets/projects/Diabordo_Kierby_project.pka",
       repoUrl: ""
     },
     {
