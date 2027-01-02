@@ -79,21 +79,11 @@ const PORTFOLIO_DATA = {
   projects: [
     {
       id: "01",
-      title: "Cisco Packet Tracer Activity (Diabordo, Kierby - Project)",
-      description:
-        "A Cisco Packet Tracer networking activity covering topology setup, device configuration, and connectivity testing.",
-      technologies: ["Cisco Packet Tracer", "Networking", "PKA"],
-      image: "assets/projects/pka-preview.jpg",
-      liveUrl: "assets/projects/Diabordo_Kierby_project.pka",
-      repoUrl: ""
-    },
-    {
-      id: "02",
       title: "AI Video Collection",
       description:
-        "A curated Google Drive folder showcasing my AI-generated video projects and creative experiments.",
-      technologies: ["AI Video", "Google Drive"],
-      image: "",
+        "A curated Google Drive folder showcasing my AI-generated video projects, chapters, and presentation slides.",
+      technologies: ["AI Video", "Chapter & Slide", "Google Drive"],
+      image: "assets/projects/ai-video-cover.jpg",
       liveUrl: "https://drive.google.com/drive/folders/1p6EZorm4aIna1TdR4kCbPJjVIgBBr3jZ?usp=sharing",
       repoUrl: ""
     }
